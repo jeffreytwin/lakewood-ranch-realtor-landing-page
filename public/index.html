@@ -8,10 +8,12 @@
 // Google Analytics 4 + Google Ads. Only the live domain reports, so previews
 // and local tests stay out of the numbers; add ?ga_debug to any URL to send
 // events anyway and see them in GA4's DebugView.
-// To switch on Google Ads conversions, fill in ads.id (AW-...) and the labels.
+// Google Ads: ads.id is the Life At Lakewood account's tag and formLabel is its
+// "Realtor landing page - form lead" conversion action. callLabel is blank, so
+// phone taps are not sent to Google Ads; fill it in to switch that on.
 window.LW_TAGS = {
   ga4: 'G-T6CSETKJXL',
-  ads: { id: '', formLabel: '', callLabel: '' }
+  ads: { id: 'AW-10775900763', formLabel: 'WlZUCLas1ModENvkrJIo', callLabel: '' }
 };
 (function () {
   window.dataLayer = window.dataLayer || [];
